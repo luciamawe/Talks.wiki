@@ -1,0 +1,1 @@
+Presentation on Motivation and Cognition in Adolescence, part of the UCL Grand Challenges Multidisciplinary Workshop on Social Integration of Young People. Delivered on June 27, 2017, at the Department of Experimental Psychology, UCL. 
